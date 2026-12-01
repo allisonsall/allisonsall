@@ -15,8 +15,9 @@ Principal product designer in Atlanta. I design consumer health and wellness pro
 
 The app's source is private. I'm happy to walk through the code, the specs or a build during an interview.
 
-**🧭 NewtonX homepage redesign** (client work). A redesigned, responsive homepage organized around the platform's three pillars, plus a Platform (NewtonX Hub) page, built in Next.js from Figma on a base by Kendall Batchelor.
-- **Preview:** [newtonx-homepage.vercel.app](https://newtonx-homepage.vercel.app/)
+**🧭 NewtonX homepage redesign** (client work). I led the NewtonX homepage redesign end to end: design, animations and coded prototypes built with Claude, through launch. It's a responsive homepage organized around the platform's three pillars, plus a Platform (NewtonX Hub) page.
+- **Live:** [newtonx.com](https://www.newtonx.com/)
+- **Coded prototype:** [newtonx-homepage.vercel.app](https://newtonx-homepage.vercel.app/)
 - **Portfolio:** [allysall.com](https://allysall.com/)
 
 Client code stays in the client's repo. Shared with NewtonX's permission.
