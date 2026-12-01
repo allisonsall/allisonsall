@@ -17,6 +17,6 @@ The app's source is private. I'm happy to walk through the code, the specs or a 
 
 ## How I work
 
-- Specs before pixels, pixels before code, and real code before I call a design done
-- Designing for behavior change, AI features and clinician workflows
+- Pencils before pixels, strategy before code, and prototypes and code for design
+- Designing for behavior change, AI features and workflows
 - Comfortable in Figma, TypeScript, React Native, and prompt and agent design
