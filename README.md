@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Allison 👋
 
-<!--
-**allisonsall/allisonsall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Principal product designer in Atlanta. I design consumer health and wellness products, and lately I've been building them too.
 
-Here are some ideas to get you started:
+📁 Portfolio and case studies: [allysall.com](https://allysall.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+**🌙 Mooncircle** is an iOS app I designed and built end to end with AI pair-programming (Claude Code). It's a daily reflection ritual paced by the lunar cycle, with AI-written interpretations.
+
+- **App:** Expo (React Native) with expo-router, TypeScript
+- **Backend:** Node + Express (TypeScript) calling the Claude API, Supabase for data and auth
+- **Process:** I wrote the brand strategy, user flows and specs first, then built from them. Product docs live alongside the code.
+- **Site:** [mooncircle.app](https://mooncircle.app) · [source](https://github.com/allisonsall/mooncircle-site)
+
+The app's source is private. I'm happy to walk through the code, the specs or a build during an interview.
+
+## How I work
+
+- Specs before pixels, pixels before code, and real code before I call a design done
+- Designing for behavior change, AI features and clinician workflows
+- Comfortable in Figma, TypeScript, React Native, and prompt and agent design
