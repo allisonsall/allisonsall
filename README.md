@@ -6,7 +6,7 @@ Principal product designer in Atlanta. I design consumer health and wellness pro
 
 ## What I'm building
 
-**🌙 Mooncircle** is an iOS app I designed and built end to end with AI pair-programming (Claude Code). It's a daily reflection ritual paced by the lunar cycle, with AI-written interpretations.
+**🌙 Mooncircle** is an iOS app I designed and built end to end with AI pair-programming (Claude Code). It's a daily reflection ritual paced by tarot and the moon, with AI-written interpretations.
 
 - **App:** Expo (React Native) with expo-router, TypeScript
 - **Backend:** Node + Express (TypeScript) calling the Claude API, Supabase for data and auth
